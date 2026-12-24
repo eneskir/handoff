@@ -1,0 +1,6 @@
+{
+  "name": "handoff",
+  "description": "Hands a project over between AI coding tools: wrap up in one, continue in another.",
+  "license": "MIT",
+  "keywords": ["handoff", "codex", "session", "notes"]
+}
