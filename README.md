@@ -1,5 +1,7 @@
 # handoff
 
+> **This skill has moved.** It lives with all the others in [one repository](https://github.com/eneskir/one-braincell-addons/tree/main/skills/handoff) and is kept up to date there.
+
 Switch between AI coding tools on the same project without explaining it again. Work in one tool, type "wrap up", open another, type "continue", and it picks up where the first one stopped.
 
 It is a few Python files and a folder of plain text notes on your computer. There is no server and no account, and it needs nothing beyond Python.
